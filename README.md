@@ -11,8 +11,9 @@ One repo, complete skills. Nothing partial — every check, every step, verified
 | `security-audit` | Master production-readiness security audit. 85 checks + OWASP Top 10 (web + LLM), multi-agent roles (Auditor / Fixer / Verifier), live probing, evidence standard, deploy gate. | ✅ Ready |
 | `security-fix` | Fix security findings with the least code possible. Minimal, complete changes. | ✅ Ready |
 | `pentest` | Actively test a web app, API, or codebase by attempting real exploits and proving each finding with a working proof-of-concept. Staging first, authorized targets only. | ✅ Ready |
-| `design-unslop` | Master design skill. Build a screen/app so it never looks vibe-coded, or transform a vibe-coded app into a massive design. Unslop passes, Hallmark themes + floor, art direction, Awwwards bar, lib-first components. | ✅ Ready |
-| `code-humanizer` | Write code that reads like a human wrote it. Remove AI tells (verbose comments, generic names, over-abstraction), use human style, rewrite AI code to pass review. | ✅ Ready |
+| `bug-hunt` | Hunt for security bugs on an authorized target like a senior bug-bounty researcher — find the bug, prove the impact, report only what passes the 7-Question Gate. Authorized targets only. | ✅ Ready |
+| `design-unslop` | Master design skill. Build a screen/app so it never looks vibe-coded, or transform a vibe-coded app into a massive design. Unslop passes, Hallmark themes + floor, art direction, Awwwards bar, lib-first components. Impeccable audit merged 28 Nov 2026 (24 commands, 42-rule slop detector, polish playbooks; design-pick rule outranks it). | ✅ Ready |
+| `code-humanizer` | Write code that reads like a human wrote it. Remove AI tells (verbose comments, generic names, over-abstraction), use human style, rewrite AI code to pass review. Writing guidelines merged 28 Nov 2026. | ✅ Ready |
 | `minimal-code` | Write the least code that solves the problem. Delete first, use the library, no dead code, no speculation. Smallest complete change. Ask before coding; per-step success criteria, verified in a loop (Karpathy guidelines merged as a reference, 19 Nov 2026 — no new skill). | ✅ Ready |
 | `skill-evolution` | Train any agent skill like a neural network — epochs, learning rate, validation gates — without touching model weights. Bounded edits, gated acceptance, nightly sleep cycles. | ✅ Ready |
 | `spec-kit` | Spec-driven development: specifications drive code — constitution → specify → clarify → plan → tasks → analyze → implement → converge, plus bug and idea-assessment extensions. | ✅ Ready |
@@ -21,11 +22,11 @@ One repo, complete skills. Nothing partial — every check, every step, verified
 | `instagram-craft` | Plan, write, and review Instagram content — Reels, carousels, captions, Stories, profile, comments, DMs. Draft only, never auto-posts. | ✅ Ready |
 | `youtube-craft` | Plan, write, package, and review YouTube videos — scripts, titles, retention, chapters, Shorts. Draft only, never publishes. | ✅ Ready |
 | `coding-craft` | Write, test, debug, review, and verify code — TDD, debugging, five-axis review, verification before done, APIs, docs. | ✅ Ready |
-| `ship-workflow` | Take work from idea to production — plan, constrain, dispatch, execute, scope, git, CI/CD, launch, OSS PRs. | ✅ Ready |
+| `ship-workflow` | Take work from idea to production — plan, constrain, dispatch, execute, scope, git, CI/CD, launch, OSS PRs. Vercel pack merged 28 Nov 2026 (deploy, CLI tokens, React, view transitions). | ✅ Ready |
 | `codebase-intelligence` | Understand a codebase before touching it — graph mapping, official docs, history, corrections into rules. | ✅ Ready |
 | `job-search` | Find roles, score fit honestly, tailor CV + cover letter, verify the submission landed, prep for interviews, negotiate pay, write contracts. | ✅ Ready |
 | `lead-gen` | Find evidence-backed first customers and leads from public signals, draft outreach that is never sent, verify contact details honestly. | ✅ Ready |
-| `video-craft` | Direct and produce short videos — stickman, premium reels, HTML-to-video, code-to-video, full-pipeline — analyse video, generate voiceover. | ✅ Ready |
+| `video-craft` | Direct and produce short videos — stickman, premium reels, HTML-to-video, code-to-video, full-pipeline — analyse video, generate voiceover. AI media studios merged 28 Nov 2026 (Higgsfield + Generative AI; keys via Vault, spend on owner's word). | ✅ Ready |
 | `linkedin-craft` | Plan, draft, audit, and humanise LinkedIn posts, comments, replies, and profiles — DRAFT ONLY, the owner posts himself. | ✅ Ready |
 | `multi-agent-team` | Run one owner and a team of specialist agents as a single unit — one command in, research gated by the whole team, a human-readable plan, execution with a test after every step, and nothing ships without the owner's pass. | ✅ Ready |
 | `outreach-craft` | Write, send, follow up, and diagnose cold outreach that gets replies — email, WhatsApp, and calls — with hard rewrite triggers, deliverability checks, and a log that makes the next decision visible. | ✅ Ready |
@@ -122,6 +123,10 @@ One repo, complete skills. Nothing partial — every check, every step, verified
 | `stress-test-ui.md` | Worst-case data stress test — toggle, failure signatures, truncate/wrap/clamp |
 | `reference-lookups.md` | Design-intelligence lookups — palettes, pairings, guidelines; verify before applying |
 | `webgl-3d.md` | Three.js only with purpose — minimal scene, model loading, performance rules, static poster |
+| `slop-detector.md` | Systematic slop audit — 42 checkable rules, 19 refuse defaults, 6-rule immediate tier, severity P0–P3 |
+| `audit-commands.md` | The 24 audit/polish commands grouped, with routes into this skill's refs; live/generate excluded |
+| `polish-playbooks.md` | Critique + polish method — dual assessment, heuristic scoring, severity, personas, cognitive load, re-run trend |
+| `web-design-guidelines.md` | Web Interface Guidelines review — accessibility, focus, forms, animation, typography, images, performance, navigation, touch, safe areas, dark mode, i18n, hydration, copy |
 
 ## References inside code-humanizer
 
@@ -137,6 +142,7 @@ One repo, complete skills. Nothing partial — every check, every step, verified
 | `commit-messages.md` | Human commit messages — lowercase, short, imperative, what + why not how |
 | `error-messages.md` | User-facing errors — what happened in plain words, what to do next, no codes, no blame |
 | `test-naming.md` | Readable tests — names that are sentences about behaviour, with the condition, one behaviour per test |
+| `writing-guidelines.md` | Docs and prose review — plan and content type, voice and tone, banned words, concision, AI tells, headings, structure, lists, code blocks, placeholders, units, emphasis, punctuation, links, quality checklist |
 
 ## References inside minimal-code
 
@@ -192,6 +198,24 @@ One repo, complete skills. Nothing partial — every check, every step, verified
 | `owasp-pentest-coverage.md` | OWASP Top 10:2025 testability |
 | `ci-pentest-gate.md` | Diff-scoped PR gate |
 | `managed-continuous.md` | Managed/continuous testing |
+
+## References inside bug-hunt
+| File | What it is |
+|---|---|
+| `router-pick-playbook.md` | Mode confirmation, mindset, 5-phase non-linear workflow, class router, timing rules, pushback protocol |
+| `recon-pipeline.md` | Recon — scope, enumeration, mapping the target before testing |
+| `injection.md` | SQLi / NoSQLi / XSS / SSTI / XXE / LDAP / HTML / LFI / deserialization / RCE + probing order |
+| `auth-session.md` | ATO paths, reset / MFA / session / JWT / OAuth / SAML, brute-force, CAPTCHA |
+| `access-control.md` | IDOR, broken access control, privilege escalation |
+| `api-security.md` | API testing — BOLA, mass assignment, rate limits, schema abuse |
+| `business-logic.md` | Logic flaws — pricing, workflow, state, race conditions |
+| `cloud-misconfig.md` | Cloud misconfigurations — buckets, IAM, secrets, logging |
+| `platform-stacks.md` | Stack-specific classes — web, mobile, API surfaces |
+| `chains-escalation.md` | Chaining low findings into impact — escalation paths |
+| `payload-arsenal.md` | Payload patterns + proof bar — marker discipline, body-diff rule, n≥10 / 2σ sample rule |
+| `reporting-templates.md` | Title formula, <600-word template, CVSS quick, severity guide, never-submit list, 60s pre-submit checklist |
+| `seven-question-gate.md` | The 7-Question Gate — all 7 questions, pre-submission gates, retraction discipline |
+| `web3-opportunistic.md` | Web3 + meme-coin classes (opportunistic only) — 10 + 8 classes, one ref |
 
 ## References inside motion-craft
 
@@ -284,6 +308,12 @@ Scripts in `scripts/`: hooks.json (21 formulas), hookscore.py, title.py, retenti
 | `references/oss-prs.md` | Open-source PR pipeline + fork PR handoff |
 | `references/launch.md` | Pre-launch checklist, flags, staged rollout, rollback, error budget |
 | `references/vercel.md` | Vercel cost/performance optimisation + preview environment parity |
+| `references/vercel-deploy.md` | Deploy flows — state checks, team scope, git-push vs CLI vs link, output, troubleshooting |
+| `references/vercel-cli-tokens.md` | CLI tokens — discovery order, env-var-only auth, ORG+PROJECT ID pairing, env vars/domains/logs, plan changes ask-first |
+| `references/vercel-optimize.md` | Optimisation — observability-first, framework table, blockers, gate budget, recommendation + scanner rules |
+| `references/vercel-react.md` | React best practices (70 rules, 8 categories) + composition patterns + React Native skills |
+| `references/vercel-view-transitions.md` | View transitions — 5 patterns, shared elements, `default="none"` discipline, Next.js, reduced motion |
+| `references/vercel-find-skills.md` | Find skills — leaderboard first, search, verify, present, install only on word |
 | `references/platform-ship.md` | Shipping a Chrome extension (MV3 + store) and an Expo app (EAS + stores) |
 
 ## References inside codebase-intelligence
@@ -332,6 +362,8 @@ Scripts in `scripts/`: hooks.json (21 formulas), hookscore.py, title.py, retenti
 | `references/openmontage.md` | Full-pipeline production — pipeline-first, capability envelope, zero-key path, runtime choice |
 | `references/watch-voice-audio.md` | Watch a video + voiceover — engines, transcript limits, voice generation, sample-rate gate |
 | `references/code-graphics.md` | Code-drawn graphics — Manim scenes, isometric SVG explainer method, fetching source media |
+| `references/higgsfield-studio.md` | Higgsfield studio — 38 models, one prompt bar, per-model settings, batch ≤4 with 1-clip proof first, cost per batch |
+| `references/generative-ai-studio.md` | Generative AI studio — 600+ models across 14 studios via MuAPI, setup, studio selection, cost per batch |
 
 ## References inside linkedin-craft
 
@@ -377,4 +409,4 @@ Scripts in `scripts/`: hooks.json (21 formulas), hookscore.py, title.py, retenti
 - **Graph first.** Build the project graph before reading code; update it after changes. Never read the whole codebase.
 
 ## Provenance
-Built from the 85-check pre-launch audit (Mayank Shah v2.0), OWASP Top 10 (2025 + LLM), the Cloudflare 6-phase audit workflow, viral pre-launch checklists, SkillOpt (Microsoft) for skill evolution, GitHub Spec Kit (github/spec-kit, MIT) for spec-kit, and the Strix pentest skill family (Apache-2.0, summarised tool-generically) plus OWASP Top 10:2025 / API Security Top 10 (2023) for pentest. Batch 2 (19 Nov 2026): `seo` from 28 sources (MIT, AgriciDaniel; FLOW prompts CC BY 4.0), `instagram-craft` from 13 and `youtube-craft` from 11 (no license files in source dirs; scripts/data copied as functional assets), `coding-craft` from 24, `ship-workflow` from 23, `codebase-intelligence` from 9, `job-search` from 7, `lead-gen` from 11, `video-craft` from 11 (openmontage AGPLv3 and ghost-downloader GPLv3 method/usage only, no code), `linkedin-craft` from the linkedin-skills bundle (MIT, distilled, draft-only) — all distilled in own words; pilots gated PASS per skill-evolution (every new skill 4/4 validation). `multi-agent-team` (20th skill, 19 Nov 2026): distilled in own words from dispatching-parallel-agents, executing-plans, brainstorming, verification-before-completion, elephant-goldfish-model, advisor-orchestrator-worker, agency-agents (roles only); routes to the other Rkhshak skills instead of re-teaching them; pilot gated PASS (train 8/8, validation 4/4 vs baseline 2/8 and 0/4), shipped v1 as-is, no edit. `outreach-craft` (21st skill, 19 Nov 2026): built from the owner's two 0-reply outreach runs (job-search cold email and agency local-business outreach, kept separate, never blended) and distilled in own words from first-customer-finder, scout, yc-outreach, check-if-email-exists, google-maps-scraper-kit; routes to lead-gen for finding instead of re-teaching it; pilot gated PASS (train 8/8, validation 4/4 vs baseline 0/8 and 0/4), shipped v1 as-is, no edit. `karpathy-guidelines` merged into `minimal-code` (19 Nov 2026) as `references/karpathy-guidelines.md` — distilled in own words from Andrej Karpathy's post on LLM coding pitfalls (MIT source, multica-ai/andrej-karpathy-skills); only the two additive bits were wired into the skill (ask before coding; per-step success criteria + verify loop), principles 2+3 map to the existing refs instead of being repeated; no new skill, still 21 skills.
+Built from the 85-check pre-launch audit (Mayank Shah v2.0), OWASP Top 10 (2025 + LLM), the Cloudflare 6-phase audit workflow, viral pre-launch checklists, SkillOpt (Microsoft) for skill evolution, GitHub Spec Kit (github/spec-kit, MIT) for spec-kit, and the Strix pentest skill family (Apache-2.0, summarised tool-generically) plus OWASP Top 10:2025 / API Security Top 10 (2023) for pentest. Batch 2 (19 Nov 2026): `seo` from 28 sources (MIT, AgriciDaniel; FLOW prompts CC BY 4.0), `instagram-craft` from 13 and `youtube-craft` from 11 (no license files in source dirs; scripts/data copied as functional assets), `coding-craft` from 24, `ship-workflow` from 23, `codebase-intelligence` from 9, `job-search` from 7, `lead-gen` from 11, `video-craft` from 11 (openmontage AGPLv3 and ghost-downloader GPLv3 method/usage only, no code), `linkedin-craft` from the linkedin-skills bundle (MIT, distilled, draft-only) — all distilled in own words; pilots gated PASS per skill-evolution (every new skill 4/4 validation). `multi-agent-team` (20th skill, 19 Nov 2026): distilled in own words from dispatching-parallel-agents, executing-plans, brainstorming, verification-before-completion, elephant-goldfish-model, advisor-orchestrator-worker, agency-agents (roles only); routes to the other Rkhshak skills instead of re-teaching them; pilot gated PASS (train 8/8, validation 4/4 vs baseline 2/8 and 0/4), shipped v1 as-is, no edit. `outreach-craft` (21st skill, 19 Nov 2026): built from the owner's two 0-reply outreach runs (job-search cold email and agency local-business outreach, kept separate, never blended) and distilled in own words from first-customer-finder, scout, yc-outreach, check-if-email-exists, google-maps-scraper-kit; routes to lead-gen for finding instead of re-teaching it; pilot gated PASS (train 8/8, validation 4/4 vs baseline 0/8 and 0/4), shipped v1 as-is, no edit. `karpathy-guidelines` merged into `minimal-code` (19 Nov 2026) as `references/karpathy-guidelines.md` — distilled in own words from Andrej Karpathy's post on LLM coding pitfalls (MIT source, multica-ai/andrej-karpathy-skills); only the two additive bits were wired into the skill (ask before coding; per-step success criteria + verify loop), principles 2+3 map to the existing refs instead of being repeated; no new skill, still 21 skills. Batch 3 (28 Nov 2026): `bug-hunt` (22nd skill) distilled in own words from bb-methodology + 58 hunt-* (MIT code / CC BY 4.0 content, Sachin Sharma) + triage-validation gate; authorized targets only, 7-Question Gate before any submission, no scripts without the owner's word; pilot gated PASS (train 8/8, validation 4/4 vs baseline 2/8 and 0/4), shipped v1 as-is, no edit. Vercel pack (10 sources) merged into `ship-workflow` (deploy, CLI tokens, composition, React, view transitions, find-skills; web-design-guidelines → design-unslop, writing-guidelines → code-humanizer); pilot gated PASS (train 8/8, validation 4/4 vs baseline 2/8 and 1/4), no edit. `impeccable` merged into `design-unslop` (24 commands + 42 documented slop rules + polish playbooks; engine binary/detector/live mode/hook never without the owner's word; design-pick rule outranks it); pilot gated PASS (train 20/20, validation 10/10 vs baseline 9/20 and 4/10), no edit. AI media studios merged into `video-craft` (open-higgsfield 38 models + open-generative-ai 600+ models / 14 studios; keys via Vault, spend on owner's word with cost per batch); pilot gated PASS (train 16/16, validation 8/8 vs baseline 3/16 and 2/8), no edit.
