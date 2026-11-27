@@ -36,7 +36,10 @@ screen, use design-unslop; for motion on a UI, use motion-craft.
   render-time network fetches.
 - **Keys are the user's step.** Paid providers need the user's key AND explicit
   yes, with a cost estimate before generation starts. Never put a key in chat,
-  memory, or a file outside the provider's own config.
+  memory, or a file outside the provider's own config. The Higgsfield platform
+  key (`id:secret`) and the MuAPI key go through Secure Vault only — never in
+  chat, files, URLs, or git. Generation spend only on the user's word, with
+  the per-batch cost shown first.
 
 ## Workflow
 1. **Pick the tool by the brief** (cheapest that expresses the design):
@@ -46,6 +49,8 @@ screen, use design-unslop; for motion on a UI, use motion-craft.
    - Motion-graphics-led build, HTML/CSS/GSAP → `references/hyperframes.md`
    - Full pipeline (research → script → assets → compose) → `references/openmontage.md`
    - Math/concept explainer, code-drawn → `references/code-graphics.md` (Manim + isometric SVG method)
+   - Named-model image/video generation, one prompt bar → `references/higgsfield-studio.md`
+   - Broad multi-studio generation (image + video + audio, lip sync, cinema, workflows, agents) → `references/generative-ai-studio.md`
    - Watch/answer a video, or voiceover/dub → `references/watch-voice-audio.md`
 2. **Plan from the material.** Transcribe first where speech drives the cut;
    plan from the transcript. Cut pauses, fillers, dead sections. Keep
@@ -71,9 +76,11 @@ screen, use design-unslop; for motion on a UI, use motion-craft.
 | `references/openmontage.md` | Full-pipeline production — pipeline-first, capability envelope, zero-key path, runtime choice |
 | `references/watch-voice-audio.md` | Watch a video + voiceover — engines, transcript limits, voice generation, sample-rate gate |
 | `references/code-graphics.md` | Code-drawn graphics — Manim scenes, isometric SVG explainer method, fetching source media |
+| `references/higgsfield-studio.md` | Higgsfield studio — self-hosted AI image/video generation, 38 models, one prompt bar, key + cost-per-batch discipline |
+| `references/generative-ai-studio.md` | Generative AI studio — self-hosted 600+ models across 14 studios via MuAPI, key + cost-per-batch discipline |
 
 ## Provenance
-Distilled in our own words from: `directing-stickman-videos` (MIT); `hypit` (MIT); `lapoz-reels` (original implementation of an observed method — holds none of the vendor's paid files, never claims an output was made by the vendor); `hyperframes` (Apache 2.0, heygen-com/hyperframes); `openmontage` (AGPLv3, calesthio/OpenMontage — method distilled only, no code copied; the tool itself is AGPL, so hosted/modified use triggers its source-sharing terms); `watch` v0.3.2 (MIT); `voicestudio` (MIT, debpalash/VoiceStudio); `video_audio_sample_rate_gate`; `manim` (MIT, Manim Community v0.22.0); `anatomy` (MIT/CC-BY — method distilled only, no assets, no blobs); `ghost-downloader` (GPLv3, xiaoyouchr/ghost-downloader-3 — usage playbook only, no code copied). No source text copied verbatim beyond short terms of art; no project names, personal data, or credentials carried over.
+Distilled in our own words from: `directing-stickman-videos` (MIT); `hypit` (MIT); `lapoz-reels` (original implementation of an observed method — holds none of the vendor's paid files, never claims an output was made by the vendor); `hyperframes` (Apache 2.0, heygen-com/hyperframes); `openmontage` (AGPLv3, calesthio/OpenMontage — method distilled only, no code copied; the tool itself is AGPL, so hosted/modified use triggers its source-sharing terms); `watch` v0.3.2 (MIT); `voicestudio` (MIT, debpalash/VoiceStudio); `video_audio_sample_rate_gate`; `manim` (MIT, Manim Community v0.22.0); `anatomy` (MIT/CC-BY — method distilled only, no assets, no blobs); `ghost-downloader` (GPLv3, xiaoyouchr/ghost-downloader-3 — usage playbook only, no code copied); `open-higgsfield` (wide-trace/open-higgsfield — no LICENSE file in repo, self-host/personal use only, method distilled only, no code copied); `open-generative-ai` (MIT, Anil-matcha/Open-Generative-AI — method distilled only, no code copied). No source text copied verbatim beyond short terms of art; no project names, personal data, or credentials carried over.
 
 ## Report format
 Tool picked (and why) · plan approved (what version) · build (what was rendered, at what quality) · audio gate (rates probed/resampled) · verification (ffprobe + frame watch results) · delivered file (path) · what still needs the user's yes (post/publish, paid generation).
