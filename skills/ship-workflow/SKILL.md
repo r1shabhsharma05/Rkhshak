@@ -37,7 +37,13 @@ No setup. No config. The agent reads this skill and the references, then runs th
 | `references/ci-cd.md` | Quality-gate pipeline, GitHub Actions, deploy strategies, environments |
 | `references/oss-prs.md` | Open-source PR pipeline + fork PR handoff |
 | `references/launch.md` | Pre-launch checklist, flags, staged rollout, rollback, error budget |
-| `references/vercel.md` | Vercel cost/performance optimisation + preview environment parity |
+| `references/vercel.md` | Vercel hub — hard constraints (Vault-only tokens, deploy only on explicit word, always probe live, preview parity), deploy decision, optimisation pipeline, preview parity |
+| `references/vercel-deploy.md` | Deploy to Vercel — state checks, team scope, git-push vs CLI vs link flows, no-auth temporary fallback (gated), output, troubleshooting |
+| `references/vercel-cli-tokens.md` | Vercel CLI with tokens — token discovery order, env-var-only auth, project/team scope, env vars, domains, logs, plan changes |
+| `references/vercel-optimize.md` | Metric-backed Vercel cost/performance audit — observability-first doctrine, gates, blockers, candidate-bound scope, recommendation + scanner rules |
+| `references/vercel-react.md` | React/Next.js performance rules (70, by priority), composition patterns, React Native/Expo rules |
+| `references/vercel-view-transitions.md` | Native React view transitions — patterns in order, types, shared elements, Next.js specifics, reduced motion |
+| `references/vercel-find-skills.md` | Discover an installable skill before building from scratch — leaderboard, search, verify, present, install on word |
 | `references/platform-ship.md` | Shipping a Chrome extension (MV3 + store) and an Expo app (EAS + stores) |
 
 ## Rules
@@ -50,4 +56,4 @@ No setup. No config. The agent reads this skill and the references, then runs th
 - **Deploy is a separate approval.** Building is not shipping; a green build is not a deploy decision. (See `security-audit` deploy authorization.)
 
 ## Provenance
-Distilled in our own words from: brainstorming (MIT), idea-refine (MIT), thinking-out-loud, planning-and-task-breakdown (MIT), constraint-driven-development (MIT), doubt-driven-development (MIT), elephant-goldfish-model (Apache 2.0), executing-plans (MIT), dispatching-parallel-agents (MIT), incremental-implementation (MIT), scope-creep-detector (MIT), git-workflow-and-versioning (MIT), using-git-worktrees (MIT), finishing-a-development-branch (MIT), ci-cd-and-automation (MIT), github-actions-pro (MIT), github-oss-prs (MIT), github_fork_pr_handoff, shipping-and-launch (MIT), vercel-optimize (MIT), vercel_preview_env_parity, chrome-extensions (MIT), expo-pro (MIT). Full method and examples live in those sources.
+Distilled in our own words from: brainstorming (MIT), idea-refine (MIT), thinking-out-loud, planning-and-task-breakdown (MIT), constraint-driven-development (MIT), doubt-driven-development (MIT), elephant-goldfish-model (Apache 2.0), executing-plans (MIT), dispatching-parallel-agents (MIT), incremental-implementation (MIT), scope-creep-detector (MIT), git-workflow-and-versioning (MIT), using-git-worktrees (MIT), finishing-a-development-branch (MIT), ci-cd-and-automation (MIT), github-actions-pro (MIT), github-oss-prs (MIT), github_fork_pr_handoff, shipping-and-launch (MIT), vercel-optimize (MIT), vercel_preview_env_parity, deploy-to-vercel, vercel-cli-with-tokens, vercel-composition-patterns, vercel-react-best-practices, vercel-react-native-skills, vercel-react-view-transitions, vercel-find-skills, vercel-skills (wrapper), chrome-extensions (MIT), expo-pro (MIT). Full method and examples live in those sources.
