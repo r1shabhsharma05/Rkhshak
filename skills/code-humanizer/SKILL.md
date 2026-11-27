@@ -49,6 +49,7 @@ Works with Claude, Codex, and any agent that reads SKILL.md. The rules are writt
 | `references/commit-messages.md` | Human commit messages — lowercase, short, imperative, what + why not how |
 | `references/error-messages.md` | User-facing errors — what happened in plain words, what to do next, no codes, no blame |
 | `references/test-naming.md` | Readable tests — names that are sentences about behaviour, with the condition, one behaviour per test |
+| `references/writing-guidelines.md` | Docs and prose review — plan and content type, voice and tone, banned words, concision, AI tells, headings, structure, lists, code blocks, placeholders, units, emphasis, punctuation, links, quality checklist — terse `file:line` findings. |
 
 ## Rules
 - **Never fake mistakes.** No deliberate typos, no fake bugs, no sloppy formatting to "look human". Human code is good code. The skill removes AI tells, it does not add human flaws.
