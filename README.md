@@ -32,6 +32,12 @@ One repo, complete skills. Nothing partial — every check, every step, verified
 | `outreach-craft` | Write, send, follow up, and diagnose cold outreach that gets replies — email, WhatsApp, and calls — with hard rewrite triggers, deliverability checks, and a log that makes the next decision visible. | ✅ Ready |
 
 ## How to use
+1. Pick a skill from the table above. Its folder is `skills/<skill-name>/`.
+2. Copy the whole folder, including `references/`, into your agent's skills folder. If your agent has none, tell it to read `skills/<skill-name>/SKILL.md` directly.
+3. Read `SKILL.md` first. It says when to use the skill, the workflow, and the rules.
+4. Open the files in `references/` when the workflow points to them.
+
+**Example: `security-audit`**
 1. Copy `skills/security-audit/` into your agent's skills folder (or read `skills/security-audit/SKILL.md` directly).
 2. Before any production audit, read the SKILL.md — it tells you when to use it, the multi-agent workflow, the evidence standard, and the gate.
 3. The actual checklists live in `skills/security-audit/references/` — run every check, collect evidence, write AUDIT.md.
