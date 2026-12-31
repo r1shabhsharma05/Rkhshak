@@ -93,6 +93,9 @@ to attack and defend real systems, so they are reviewed harder:
   Uncertain security advice is worse than no advice, and it will not merge
   until it is certain.
 
+To report a security issue, follow [SECURITY.md](SECURITY.md). Do not post
+exploit details in a public issue.
+
 ## Before you open a PR
 
 Run the validator. It checks frontmatter, description length, broken links,
