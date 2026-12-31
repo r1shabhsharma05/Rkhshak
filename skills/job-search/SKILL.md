@@ -66,6 +66,29 @@ is the entry point; for lead generation and outreach, use lead-gen instead.
    one consolidated counter. For freelance work, contract before work starts.
    See `references/salary-negotiation.md` and `references/contracts-proposals.md`.
 
+## Example
+
+**Goal (restated, user confirmed):** Apply to a mid-level backend engineer role (remote, EU time zones). The posting asks for Python, PostgreSQL, REST API design, and Kubernetes.
+
+**CV facts the user provided (only these):** [N] years building Python services at [current employer]; designed and shipped one internal REST API used by another team; wrote PostgreSQL queries and migrations; no Kubernetes experience; no container orchestration work named.
+
+**Fit score (honest):**
+- Match: Python service work (evidence: [current employer], [N] years). 
+- Match: PostgreSQL (evidence: queries and migrations in the same role).
+- Partial: REST API design (evidence: one internal REST API used by another team; no public scale or spec work stated).
+- Gap (not papered over): Kubernetes is required by the posting. The CV shows no Kubernetes or container orchestration experience. The agent does not add "Kubernetes", "Docker", or "cloud native" to the CV or cover letter. It reports the gap plainly and asks the user if they have real Kubernetes experience not on the CV. If not, the role stays a partial fit and the user decides whether to apply.
+
+**Tailored application (from evidence only):**
+- CV summary leads with the Python service and PostgreSQL work already on the CV. No metrics are added; `[N]` is left where a number would help until the user provides it.
+- Cover letter names the internal REST API and PostgreSQL migration work as proof for the API and data requirements. It does not claim Kubernetes. It mentions the gap only if the user chooses to address it.
+- Reviewer pass flags any phrasing that implies container or orchestration experience and removes it before the user sees the final draft.
+
+**Submission proof (after the user explicitly approves this application):**
+- Confirm the posting is still open.
+- Confirm the tailored CV file name was the one uploaded.
+- Capture the exact confirmation wording shown by the site.
+- Status remains "unconfirmed" until that confirmation text is recorded. No "applied" claim is made from a badge or silence.
+
 ## References
 | File | What it covers |
 |---|---|
