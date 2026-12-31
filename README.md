@@ -42,6 +42,28 @@ One repo, complete skills. Nothing partial — every check, every step, verified
 2. Before any production audit, read the SKILL.md — it tells you when to use it, the multi-agent workflow, the evidence standard, and the gate.
 3. The actual checklists live in `skills/security-audit/references/` — run every check, collect evidence, write AUDIT.md.
 
+## Pick a skill by situation
+
+The table above is the source of truth. Use this to pick fast.
+
+| Situation | Use | Not this |
+|---|---|---|
+| Before launch: full security pass with evidence and a deploy gate | `security-audit` | `pentest` / `bug-hunt` (active testing, not a full audit) |
+| You need to actively prove exploits on an authorized target | `pentest` | `bug-hunt` (bug-bounty report with a 7-question gate) |
+| Hunting a reportable bug on an authorized target | `bug-hunt` | `pentest` (broader exploit pass, no bounty report format) |
+| You already have a finding and need the smallest safe fix | `security-fix` | `security-audit` (finds issues, does not patch) |
+| Building or reviewing features, tests, debug, or APIs | `coding-craft` | `minimal-code` (scope/size rule only) |
+| Code works but is bloated or speculative | `minimal-code` | `code-humanizer` (style/voice, not size) |
+| Code reads like AI wrote it | `code-humanizer` | `minimal-code` |
+| UI looks vibe-coded or needs a design lift | `design-unslop` | `motion-craft` (motion only) |
+| Motion feels off, janky, or unnecessary | `motion-craft` | `design-unslop` |
+| Drafting a LinkedIn post/comment/profile (you post it) | `linkedin-craft` | `outreach-craft` (direct outreach you send) |
+| Cold email/WhatsApp/call you plan to send | `outreach-craft` | `lead-gen` (finding leads, not sending) |
+| Need first customers/leads from public signals | `lead-gen` | `outreach-craft` |
+| Planning a YouTube video/script/package | `youtube-craft` | `video-craft` (production/directing) |
+| Directing or producing a short video | `video-craft` | `youtube-craft` |
+| Planning Instagram Reels/carousels/captions (draft only) | `instagram-craft` | `youtube-craft` / `video-craft` |
+
 ## References inside security-audit
 | File | What it is |
 |---|---|
