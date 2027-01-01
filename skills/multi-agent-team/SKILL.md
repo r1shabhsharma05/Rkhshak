@@ -92,6 +92,45 @@ job, inputs, outputs, done-criteria. Summary:
    the owner's approved schedule, each reporting outcome + evidence.
    See `references/continuous-ops.md`.
 
+## Example
+Owner: "Build a landing page for my bakery. Online orders can wait."
+
+1. **Intake.** Master restates: one page, menu and opening hours,
+   no checkout, done when the page works on a phone and the owner
+   passes it.
+2. **Research gate.** Researcher checks three local bakery sites.
+   Editor objects: the note says nothing about photos, and a bakery
+   page without bread photos will not sell. Gate fails, so the
+   Researcher goes one round deeper and comes back with a photo
+   list the owner can shoot on a phone. Second review passes.
+3. **Plan.** Planner writes four steps: copy, layout, build,
+   phone check — each with an owner and a done-criteria. Team
+   reviews once, plan freezes.
+4. **Execute + test gate.** Copy goes first: Verifier checks the
+   menu and hours against the owner's list and passes the step
+   before layout starts. Layout passes its own gate the same way —
+   no step begins until the previous one is verified. Then Coder
+   builds the page. Verifier opens it on a small screen and sends
+   it back: the menu table overflows sideways and the phone number
+   is not tappable. Coder fixes both; Verifier rechecks and passes
+   the build with screenshots as evidence. The phone check runs
+   next as its own step and passes. Before the show step, the UI
+   goes through `design-unslop` — no vibe-coded look, the bakery's
+   own photos and type carry the page — and `security-audit`
+   checks the page before launch: no exposed keys, no form
+   collecting data it does not need. Both pass. Only then does
+   the final end-to-end gate run: menu, hours, tappable number,
+   and photos checked together, start to finish. It passes, with
+   the gate report written up as evidence.
+5. **Owner's pass.** Master shows the page plus the final gate
+   report. Owner says "pass, but swap the hero photo." The swap
+   is a new step, not a silent edit; nothing publishes until the
+   owner passes that version too.
+
+Two stops, both normal: the Editor's objection sent research back
+before any plan existed, and the Verifier returned the build
+instead of waving it through. That is the loop working, not failing.
+
 ## References
 | File | What it covers |
 |---|---|
